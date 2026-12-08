@@ -1,9 +1,9 @@
 ## Engineering Interests
 
-I am mostly interested in the practical engineering work that goes into creating a working robotic system. Since fall of 2021, I've led the software team for the [UW RACER project](https://www.apl.uw.edu/project/project.php?id=racer), which is developing software for autonomous offroad vehicles. My supervisor (and former PhD advisor) is [Dr. Byron Boots](https://homes.cs.washington.edu/~bboots/), who
-directs the University of Washington [Robot Learning Lab](http://robotlearning.gatech.edu).
+I am mostly interested in the practical engineering work that goes into creating a working robotic system. From fall 2021 to summer 2023, I led the software team for the [UW RACER project](https://www.apl.uw.edu/project/project.php?id=racer) developing software for autonomous offroad vehicles. The project has since spun into a startup company, [Overland AI](https://overland.ai), where I work on the navigation team. My grad school advisor was [Dr. Byron Boots](https://homes.cs.washington.edu/~bboots/), who
+directed the University of Washington [Robot Learning Lab](http://robotlearning.gatech.edu) and is currently CEO of Overland AI.
 
-Prior to that, I worked on very similar software for the [Clearpath Warthog autonomous ground vehicle](https://photos.app.goo.gl/uXSBswH8FgHnaorr5).
+Prior to RACER, I worked on very similar software for the [Clearpath Warthog autonomous ground vehicle](https://photos.app.goo.gl/uXSBswH8FgHnaorr5).
 
 For the 2020-2021 academic year, I also led the software team for a student club called [Husky Robotics](https://www.huskyrobotics.me/), which designs and builds Mars rovers to participate in the University Rover Challenge. Under my leadership, we got third place in the (admittedly virtual) 2021 competition.
 
@@ -57,5 +57,5 @@ N. Hatch. _Unsupervised Curriculum Learning for Image Clustering._ [CS 7643 Deep
 
 ## Bio
 
-I completed my Bachelor of Science degree at the [University of Chicago](http://www.uchicago.edu) in 2014, then worked for three years at an education technology startup company called [eSpark Learning](http://www.esparklearning.com). In 2017, I joined the Georgia Tech [ML PhD program](http://ml.gatech.edu/phd) and transfered to the University of Washington [CS PhD program](https://www.cs.washington.edu/academics/phd) in Winter 2020. After obtaining a master's degree from UW in 2021, I carefully decided not to pursue a career in academia and pivoted to work full-time on system software engineering for the [UW RACER project](https://www.apl.uw.edu/project/project.php?id=racer).
+I completed my Bachelor of Science degree at the [University of Chicago](http://www.uchicago.edu) in 2014, then worked for three years at an education technology startup company called [eSpark Learning](http://www.esparklearning.com). In 2017, I joined the Georgia Tech [ML PhD program](http://ml.gatech.edu/phd) and transfered to the University of Washington [CS PhD program](https://www.cs.washington.edu/academics/phd) in Winter 2020. After obtaining a master's degree from UW in 2021, I carefully decided not to pursue a career in academia and pivoted to work full-time on system software engineering for the [UW RACER project](https://www.apl.uw.edu/project/project.php?id=racer), which later became the startup [Overland AI](https://overland.ai).
 
